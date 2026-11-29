@@ -1,64 +1,59 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Hamza Naseer, Senior Full Stack Engineer and Team Lead" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" width="100%" alt="Hamza Naseer, Senior Full Stack Engineer and Team Lead" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hamza-naseer-mernstackdev/"><img src="https://img.shields.io/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=22d3ee" /></a>
-  <a href="mailto:hamzanaseer.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0b0f19?style=for-the-badge&logo=gmail&logoColor=f472b6" /></a>
-  <img src="https://img.shields.io/badge/Stripe-0b0f19?style=for-the-badge&logo=stripe&logoColor=a78bfa" />
-  <img src="https://img.shields.io/badge/Built%20with%20Claude-0b0f19?style=for-the-badge&logo=anthropic&logoColor=e8875f" />
-  <img src="https://komarev.com/ghpvc/?username=hamzaanaseer&label=VISITORS&color=0b0f19&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/hamza-naseer-mernstackdev/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hamzanaseer.dev@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://applycyber.tech">applycyber.tech</a> &nbsp;·&nbsp; <a href="https://membally.com">membally.com</a>
 </p>
 
 <p align="center">
-  <img src="./assets/numbers.svg" width="100%" alt="5+ years, 10+ AWS domains, 2M+ real-time trades, 3.2M+ records indexed" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg" /><img src="./assets/numbers-light.svg" width="100%" alt="5+ years, 10+ AWS domains, 2M+ trades, 3.2M+ records" /></picture>
 </p>
 
 <p align="center">
-  <img src="./assets/architecture.svg" width="100%" alt="How I ship: Next.js, Node and NestJS core API, MongoDB, Redis, S3, Stripe, Lambda, Claude" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-ship-dark.svg" /><img src="./assets/t-ship-light.svg" width="100%" alt="01 How I ship" /></picture>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" /><img src="./assets/architecture-light.svg" width="100%" alt="Route 53, CloudFront, Amplify, EC2 running NestJS, MongoDB, Redis, S3, EventBridge, Lambda, Stripe, Claude" /></picture>
 </p>
 
 <p align="center">
-  <img src="./assets/title-work.svg" width="100%" alt="Selected work" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-aws-dark.svg" /><img src="./assets/t-aws-light.svg" width="100%" alt="02 AWS in production" /></picture>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/aws-dark.svg" /><img src="./assets/aws-light.svg" width="100%" alt="EC2, EBS, Lambda, EventBridge, S3, CloudFront, Amplify, Route 53, IAM, Systems Manager, GitHub Actions, Fargate" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://applycyber.tech"><img src="./assets/card-applycyber.svg" width="49%" alt="ApplyCyber" /></a>
-  <a href="https://membally.com"><img src="./assets/card-membaly.svg" width="49%" alt="Membaly" /></a>
-  <img src="./assets/card-pmw.svg" width="49%" alt="PredictionMarketWhales" />
-  <a href="https://trustvector.net"><img src="./assets/card-trustvector.svg" width="49%" alt="Trust Vector" /></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-work-dark.svg" /><img src="./assets/t-work-light.svg" width="100%" alt="03 Selected work" /></picture>
+  <br/>
+  <a href="https://applycyber.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-01-dark.svg" /><img src="./assets/work-01-light.svg" width="100%" alt="ApplyCyber" /></picture></a>
+  <br/>
+  <a href="https://membally.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-02-dark.svg" /><img src="./assets/work-02-light.svg" width="100%" alt="Membaly" /></picture></a>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-03-dark.svg" /><img src="./assets/work-03-light.svg" width="100%" alt="PredictionMarketWhales" /></picture>
+  <br/>
+  <a href="https://trustvector.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-04-dark.svg" /><img src="./assets/work-04-light.svg" width="100%" alt="Trust Vector" /></picture></a>
 </p>
 
 <p align="center">
-  <img src="./assets/title-stack.svg" width="100%" alt="Toolbox" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-tools-dark.svg" /><img src="./assets/t-tools-light.svg" width="100%" alt="04 Toolbox" /></picture>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.svg" /><img src="./assets/toolbox-light.svg" width="100%" alt="TypeScript, Node.js, NestJS, Next.js, MongoDB, Redis, Stripe, Claude, AWS" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,js,python,nextjs,react,tailwind&perline=9&theme=dark" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-activity-dark.svg" /><img src="./assets/t-activity-light.svg" width="100%" alt="05 Activity" /></picture>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hamzaanaseer&hide_border=false&border_radius=10&background=0d1117&border=30363d&stroke=30363d&ring=ff9900&fire=ff9900&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=ff9900&sideLabels=8b949e&dates=6e7681" /><img src="https://streak-stats.demolab.com?user=hamzaanaseer&hide_border=false&border_radius=10&background=ffffff&border=d0d7de&stroke=d0d7de&ring=d97706&fire=d97706&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=d97706&sideLabels=59636e&dates=818b98" alt="GitHub streak" /></picture>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,redis,aws,nginx,githubactions,git,linux,postman,figma&perline=9&theme=dark" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HamzaaNaseer/HamzaaNaseer/output/snake-dark.svg" /><img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/HamzaaNaseer/HamzaaNaseer/output/snake-light.svg" /></picture>
 </p>
 
 <p align="center">
-  <img src="./assets/title-github.svg" width="100%" alt="On GitHub" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-now-dark.svg" /><img src="./assets/t-now-light.svg" width="100%" alt="06 Right now" /></picture>
+  <br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg" /><img src="./assets/now-light.svg" width="100%" alt="Right now" /></picture>
 </p>
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=hamzaanaseer&background=0b0f19&border=1e293b&border_radius=18&ring=22d3ee&fire=f472b6&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&stroke=1e293b" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs?username=hamzaanaseer&layout=compact&langs_count=8&bg_color=0b0f19&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=18&card_width=340" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HamzaaNaseer/HamzaaNaseer/output/snake-dark.svg" />
-    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/HamzaaNaseer/HamzaaNaseer/output/snake-light.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/now.svg" width="100%" alt="Right now" />
-</p>
-
-<p align="center">
-  <a href="mailto:hamzanaseer.dev@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Architect it clean. Ship it fast. Keep it running." /></a>
+  <a href="mailto:hamzanaseer.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Architect it clean. Ship it fast. Keep it running." /></picture></a>
 </p>
