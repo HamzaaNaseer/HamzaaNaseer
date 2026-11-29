@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
+  <style>.dot{animation:run 4s linear infinite}@keyframes run{from{transform:translateX(0)}to{transform:translateX(781px)}}</style>
+  <defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+  <rect x="1" y="8" width="189" height="40" rx="20" fill="#0b0f19" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="24" y="33" font-family="'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#64748b">//<tspan fill="#e2e8f0" dx="8">selected work</tspan></text>
+  <rect x="203" y="27" width="797" height="2" rx="1" fill="url(#ln)"/>
+  <circle class="dot" cx="207" cy="28" r="3.5" fill="#22d3ee"/>
+</svg>
