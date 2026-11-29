@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/hamza-naseer-mernstackdev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hamzanaseer.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Upwork-Top%20Rated%20%7C%20100%25%20JSS-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=hamzaanaseer&label=Profile%20views&color=38bdf8&style=for-the-badge" />
 </p>
 
@@ -30,7 +29,6 @@ const hamza = {
   specialties: ["SaaS architecture", "multi-tenant systems", "Stripe billing", "real-time data", "cloud security"],
   compliance:  ["ISO", "GDPR", "HIPAA"],
   aiWorkflow:  "Claude is my pair programmer. I ship faster without cutting corners.",
-  freelance:   "Upwork Top Rated, 100% Job Success",
   motto:       "Architect it clean, ship it fast, keep it running.",
 };
 ```
